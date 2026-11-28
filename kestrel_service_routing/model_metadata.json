@@ -1,0 +1,24 @@
+{
+    "model_name": "TF-IDF + LinearSVC",
+    "target": "current_team",
+    "text_feature": "request_text_sanitized",
+    "categorical_features": [
+        "channel",
+        "product_family",
+        "warranty_status",
+        "source"
+    ],
+    "team_names": [
+        "Billing",
+        "Filters & Consumables",
+        "Installs & Demo",
+        "Product Advice",
+        "Repairs",
+        "Returns & Replacement",
+        "Warranty Claims"
+    ],
+    "validation_accuracy": 0.9510392609699769,
+    "validation_macro_f1": 0.9492241307218262,
+    "validation_records": 2165,
+    "training_records": 10822
+}
